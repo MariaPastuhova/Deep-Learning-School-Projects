@@ -46,4 +46,4 @@ Python · Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn · Jupyter No
 
 ## Запуск
 
-Открыть [ноутбук]([game_of_thrones.ipynb](https://colab.research.google.com/drive/13O6SN9Hi-BnDBeFuVU77tHIyvGIS4ywj?usp=sharing)) в Google Colab и последовательно выполнить ячейки. Команды загрузки датасетов включены в ноутбук.
+Открыть [ноутбук](game_of_thrones.ipynb](https://colab.research.google.com/drive/13O6SN9Hi-BnDBeFuVU77tHIyvGIS4ywj?usp=sharing) в Google Colab и последовательно выполнить ячейки. Команды загрузки датасетов включены в ноутбук.
