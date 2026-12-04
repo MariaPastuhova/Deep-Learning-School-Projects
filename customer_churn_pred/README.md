@@ -42,7 +42,7 @@ Python · Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn · CatBoost �
 
 ## Запуск
 
-Открыть [ноутбук](customer_churn_prediction.ipynb) в Google Colab и последовательно выполнить ячейки. Команды загрузки данных и установки CatBoost включены в ноутбук.
+Открыть [ноутбук](https://colab.research.google.com/drive/1wHz9mMU5-QkjeYs2Zdye-cS4M5iyTlyF?usp=sharing) в Google Colab и последовательно выполнить ячейки. Команды загрузки данных и установки CatBoost включены в ноутбук.
 
 ## Источник задания
 
