@@ -137,7 +137,7 @@ $$w_i = \\frac{1}{\\sqrt{n_{c_i}}}$$
 
 ## Запуск
 
-1. Открыть [simpsons_classification.ipynb](simpsons_classification.ipynb) в Google Colab и подключить GPU.
+1. Открыть [simpsons_classification.ipynb](https://drive.google.com/file/d/1p53PaevxWCawssai6FO3gzkfZHgoO29y/view?usp=sharing) в Google Colab и подключить GPU.
 2. Разместить архив `journey-springfield.zip` в корне Google Drive (`MyDrive`). Архив содержит `train/`, `testset/` и `sample_submission.csv`.
 3. Последовательно выполнить ячейки подготовки данных, обучения, оценки и inference.
 4. Сохранить `best_model.pth` с весами модели и `simple_cnn_corrected.csv` с предсказаниями для Kaggle. Оба файла формируются в `/content/`.
