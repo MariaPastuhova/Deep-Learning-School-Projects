@@ -214,6 +214,6 @@ Python · PyTorch · Torchvision · timm · Albumentations · TorchMetrics · py
 
 ## Запуск
 
-Открыть [object_detection.ipynb](https://colab.research.google.com/drive/1zO17mSLoASey8XMRxVKZvGU6PPKwRwpN?usp=sharing) в Jupyter Notebook или Google Colab и последовательно выполнить ячейки. Для обучения рекомендуется GPU. Датасет загружается из Hugging Face, установка дополнительных зависимостей включена в ноутбук.
+Открыть [object_detection.ipynb](https://colab.research.google.com/drive/1OZOQT3GPjxxbaYVYzWSkLHYF1FPGDTEC?usp=sharing) в Jupyter Notebook или Google Colab и последовательно выполнить ячейки. Для обучения рекомендуется GPU. Датасет загружается из Hugging Face, установка дополнительных зависимостей включена в ноутбук.
 
 Для дополнительных сравнений в ноутбуке предусмотрен флаг `RUN_EXPERIMENTS`. Сохранение и выбор весов выполняются по валидационной mAP, тестовая выборка используется отдельной процедурой оценки.
