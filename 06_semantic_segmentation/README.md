@@ -132,4 +132,4 @@ Python · PyTorch · Torchvision · TorchMetrics · Segmentation Models PyTorch 
 
 ## Запуск
 
-Открыть [semantic_segmentation.ipynb](semantic_segmentation.ipynb) в Google Colab, подключить GPU и последовательно выполнить ячейки. Команды загрузки PH² и установки дополнительных библиотек включены в ноутбук.
+Открыть [semantic_segmentation.ipynb](https://colab.research.google.com/drive/1KgkubHecItHVDGtbQRRfV5o2vmvwXPni?usp=sharing) в Google Colab, подключить GPU и последовательно выполнить ячейки. Команды загрузки PH² и установки дополнительных библиотек включены в ноутбук.
