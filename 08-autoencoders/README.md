@@ -182,5 +182,5 @@ Python · PyTorch · Torchvision · NumPy · Pandas · Scikit-learn · Matplotli
 
 ## Запуск
 
-Основные эксперименты находятся в [autoencoders.ipynb](autoencoders.ipynb). Для запуска используются Jupyter Notebook или Google Colab, датасеты LFW и его атрибуты загружаются через kagglehub, MNIST — через torchvision. Пути к LFW задаются переменными `DATASET_PATH` и `ATTRIBUTES_PATH`.
+Основные эксперименты находятся в [autoencoders.ipynb](https://colab.research.google.com/drive/1zO17mSLoASey8XMRxVKZvGU6PPKwRwpN?usp=sharing). Для запуска используются Jupyter Notebook или Google Colab, датасеты LFW и его атрибуты загружаются через kagglehub, MNIST — через torchvision. Пути к LFW задаются переменными `DATASET_PATH` и `ATTRIBUTES_PATH`.
 
